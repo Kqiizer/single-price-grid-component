@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: hsl(204, 43%, 93%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 700px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  padding: 30px;
+  background: white;
+}
+
+.card-header h1 {
+  color: hsl(179, 62%, 43%);
+  font-size: 24px;
+}
+
+.guarantee {
+  color: hsl(71, 73%, 54%);
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.description {
+  color: hsl(218, 22%, 67%);
+  line-height: 1.6;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: row;
+}
+
+.subscription, .why-us {
+  flex: 1;
+  padding: 30px;
+  color: white;
+}
+
+.subscription {
+  background: hsl(179, 62%, 43%);
+}
+
+.subscription .price {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.subscription .price span {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.subscription button {
+  background: hsl(71, 73%, 54%);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+  font-size: 16px;
+}
+
+.subscription button:hover {
+  background: hsl(71, 73%, 50%);
+}
+
+.why-us {
+  background: hsl(179, 47%, 52%);
+}
+
+.why-us ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.why-us li {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  .card-body {
+    flex-direction: column;
+  }
+}
